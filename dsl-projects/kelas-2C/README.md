@@ -14,3 +14,10 @@ sesuai topik yang telah ditentukan.
 - Setiap proyek wajib memiliki dokumentasi.
 - Setiap proyek wajib menyertakan grammar dan implementasi DSL.
 - Setiap proyek wajib menyertakan test cases.
+
+
+## Panduan Proyek DSL
+
+1. [Buka Template Proyek DSL](templates/README.md)
+2. [Buka Dokumentasi Perkuliahan](docs/README.md)
+3. [Buka Folder Pengumpulan Proyek](dsl-projects/)
