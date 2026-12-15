@@ -17,3 +17,10 @@ Setiap proyek DSL mahasiswa diharapkan memiliki:
 
 Mahasiswa dapat menggunakan template ini sebagai
 acuan dalam mengembangkan proyek DSL masing-masing.
+
+## Panduan Proyek DSL
+
+1. [Buka Template Proyek DSL](templates/README.md)
+2. [Buka Dokumentasi Perkuliahan](docs/README.md)
+3. [Buka Folder Pengumpulan Proyek](dsl-projects/)
+
