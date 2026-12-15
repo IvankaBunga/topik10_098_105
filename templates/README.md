@@ -1,22 +1,43 @@
-# Template Proyek DSL
 
-Folder ini berisi template dan contoh struktur
-pengembangan Domain-Specific Language (DSL).
+# TEMPLATE PROYEK DOMAIN-SPECIFIC LANGUAGE (DSL)
 
-## Struktur Proyek
+## 1. Identitas Proyek
+- Nama DSL:
+- Nama Kelompok:
+- Anggota Kelompok:
+- Kelas:
+- Topik DSL:
 
-Setiap proyek DSL mahasiswa diharapkan memiliki:
+## 2. Latar Belakang dan Tujuan
+Jelaskan permasalahan yang ingin diselesaikan dan tujuan pengembangan DSL.
 
-1. README.md
-2. grammar.lark
-3. main.py
-4. test_cases/
-5. docs/
+## 3. Praktik atau Standar Acuan
+- Nama standar/praktik:
+- Sumber referensi:
+- Ketentuan yang digunakan:
+- Alasan pemilihan acuan:
 
-## Ketentuan
+## 4. Rancangan DSL
+Jelaskan karakteristik, pengguna, dan ruang lingkup DSL.
 
-Mahasiswa dapat menggunakan template ini sebagai
-acuan dalam mengembangkan proyek DSL masing-masing.
+## 5. Grammar DSL
+Tuliskan grammar DSL menggunakan format Lark.
+
+## 6. Rules dan Semantic Analysis
+Jelaskan aturan validasi dan proses semantic analysis yang diterapkan.
+
+## 7. Implementasi
+Jelaskan implementasi DSL menggunakan Python dan Lark.
+
+## 8. Pengujian
+Sertakan test cases yang valid dan tidak valid beserta hasil pengujiannya.
+
+## 9. Kesimpulan
+Jelaskan hasil dan keterbatasan DSL yang dikembangkan.
+
+## 10. Referensi
+Cantumkan seluruh sumber yang digunakan.
+
 
 ## Panduan Proyek DSL
 
